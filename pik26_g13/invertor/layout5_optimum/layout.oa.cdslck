@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      student
+HostName                       localhost.localdomain
+ProcessIdentifier              2394
+ProcessCreationTime_UTC        1777394495
+ProcessCreationTime_Readable   Tue Apr 28 18:41:35 2026 CEST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/student/upk_workarea/pik26_g13/invertor/layout5_optimum/layout.oa.cdslck
+TimeEditLocked                 Tue Apr 28 18:42:49 2026 CEST

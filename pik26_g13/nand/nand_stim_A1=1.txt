@@ -1,0 +1,6 @@
+simulator lang=spectre
+Vdd (vdd! 0) vsource dc=1.8
+Gnd (gnd! 0) vsource dc=0
+vA0 (A0 0) vsource type=pulse val0=0 val1=1.8 rise=6p fall=6p width=1n period=2n
+vA1 (A1 0) vsource dc=1.8
+c0 (0 Y) capacitor c=6f
